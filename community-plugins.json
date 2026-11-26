@@ -76452,5 +76452,12 @@
     "author": "tsubasaogawa",
     "description": "Shows a letter badge on the Windows taskbar button to tell vaults apart. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tsubasaogawa/obsidian-plugin-letter-badge"
+  },
+  {
+    "id": "onedrive-quick-sync",
+    "name": "OneDrive Quick Sync",
+    "author": "jvjjjj",
+    "description": "Synchronize your vault with any Microsoft OneDrive folder on mobile and desktop using QuickXorHash and device code authentication.",
+    "repo": "jvjjjj/onedrive-quick-sync"
   }
 ]
